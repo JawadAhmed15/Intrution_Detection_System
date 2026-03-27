@@ -18,3 +18,21 @@
 2026-02-22 17:53:23,985 [INFO] phishing_detector.routes.detect: Detection performed: phishing (Risk: 89%)
 2026-02-22 18:03:14,851 [INFO] phishing_detector.routes.detect: Detection performed: phishing (Risk: 89%)
 2026-02-23 10:15:58,056 [INFO] phishing_detector.routes.detect: Detection performed: phishing (Risk: 89%)
+2026-02-24 13:57:35,842 [INFO] phishing_detector.routes.detect: Detection performed: phishing (Risk: 91%)
+2026-02-24 13:59:09,551 [INFO] phishing_detector.routes.detect: Detection performed: legitimate (Risk: 32%)
+2026-03-05 11:10:31,576 [INFO] phishing_detector.routes.detect: Detection performed: legitimate (Risk: 40%)
+2026-03-05 11:11:15,724 [INFO] phishing_detector.routes.detect: Detection performed: phishing (Risk: 96%)
+2026-03-05 22:00:51,672 [INFO] phishing_detector.main: Database initialized
+2026-03-05 22:01:22,953 [INFO] phishing_detector.routes.detect: Detection performed: phishing (Risk: 66%)
+2026-03-05 22:02:17,231 [INFO] phishing_detector.routes.detect: Detection performed: phishing (Risk: 96%)
+2026-03-05 22:04:15,693 [INFO] phishing_detector.routes.detect: Detection performed: phishing (Risk: 93%)
+2026-03-27 18:39:46,897 [INFO] phishing_detector.main: Database initialized
+2026-03-27 18:40:52,390 [INFO] phishing_detector.routes.detect: Detection performed: phishing (Risk: 60%)
+2026-03-27 18:42:16,082 [INFO] phishing_detector.routes.detect: Detection performed: phishing (Risk: 60%)
+2026-03-27 18:42:26,099 [INFO] phishing_detector.routes.detect: Detection performed: legitimate (Risk: 7%)
+2026-03-27 18:42:28,372 [INFO] phishing_detector.routes.detect: Detection performed: legitimate (Risk: 7%)
+2026-03-27 18:46:05,334 [INFO] phishing_detector.main: Database initialized
+2026-03-27 19:04:34,617 [INFO] phishing_detector.main: Database initialized
+2026-03-27 19:39:55,972 [INFO] phishing_detector.main: Database initialized
+2026-03-27 19:46:42,425 [INFO] phishing_detector.routes.detect: Detection performed: legitimate (Risk: 45%)
+2026-03-27 19:47:29,372 [INFO] phishing_detector.routes.detect: Detection performed: legitimate (Risk: 45%)
